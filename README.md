@@ -1,6 +1,6 @@
 # Financial Dashboard Blazor
 
-A modern, high-performance financial data dashboard built with Blazor components. Visualize, analyze, and manage financial transactions across multiple departments, regions, and categories with interactive charts, grids, and real-time data insights.
+A modern, high-performance financial data [dashboard](https://www.syncfusion.com/blazor-components/blazor-dashboard) built with [Blazor components](https://www.syncfusion.com/blazor-components). Visualize, analyze, and manage financial transactions across multiple departments, regions, and categories with interactive charts, grids, and real-time data insights.
 
 ## Overview
 
@@ -52,6 +52,7 @@ dotnet run
 ```
 ## References
 
-- [Blazor DataGrid Documentation](https://blazor.syncfusion.com/documentation/datagrid/getting-started-with-web-app)
 - [Blazor Documentation](https://blazor.syncfusion.com/documentation/introduction)
+- [Blazor Dashboard Documentation](https://blazor.syncfusion.com/documentation/dashboard-layout/getting-started-with-web-app)
+- [Online Dashboard Demo](https://blazor.syncfusion.com/demos/dashboard-layout/overview?theme=fluent2)
 
